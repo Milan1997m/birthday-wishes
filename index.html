@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🎂 Happy Birthday Surprise</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <input type="radio" name="step" id="step1" class="step-radio" checked>
+  <input type="radio" name="step" id="step2" class="step-radio">
+  <input type="radio" name="step" id="step3" class="step-radio">
+
+  <!-- Falling flowers & leaves -->
+  <div class="falling-bg" aria-hidden="true">
+    <span class="petal">🌸</span><span class="petal">🍃</span><span class="petal">🌺</span>
+    <span class="petal">🌼</span><span class="petal">🍃</span><span class="petal">🌸</span>
+    <span class="petal">🌹</span><span class="petal">🍃</span><span class="petal">🌸</span>
+    <span class="petal">🌺</span><span class="petal">🍃</span><span class="petal">🌼</span>
+    <span class="petal">🌸</span><span class="petal">🍃</span><span class="petal">🌹</span>
+    <span class="petal">🌺</span><span class="petal">🍃</span><span class="petal">🌸</span>
+  </div>
+
+  <!-- Music mic decoration -->
+  <div class="mic-deco" aria-hidden="true">
+    <span class="mic-icon">🎤</span>
+    <span class="note n1">♪</span>
+    <span class="note n2">♫</span>
+    <span class="note n3">♪</span>
+  </div>
+
+  <!-- ========== STEP 1 ========== -->
+  <section class="screen screen-1">
+    <div class="gift-wrapper card-3d">
+      <div class="gift-box">
+        <div class="gift-lid"></div>
+        <div class="gift-body"></div>
+        <div class="gift-ribbon-v"></div>
+        <div class="gift-ribbon-h"></div>
+        <div class="gift-bow"></div>
+      </div>
+      <h1 class="title-glow">A Special Surprise Awaits...</h1>
+      <p class="subtitle">Kisi khaas ke liye ek chhota sa tohfa 🎁</p>
+      <label for="step2" class="btn-open pulse">
+        <span class="btn-icon">🎀</span> Open Surprise
+      </label>
+    </div>
+  </section>
+
+  <!-- ========== STEP 2 ========== -->
+  <section class="screen screen-2">
+    <div class="hero-card card-3d">
+      <div class="confetti-bg" aria-hidden="true"></div>
+      <div class="video-container">
+        <video autoplay muted loop playsinline class="birthday-video">
+          <source src="images/video.mp4" type="video/mp4">
+        </video>
+        <div class="video-fallback">
+          <span class="big-cake">🎂</span>
+          <p>Video: <strong>birthday-video.mp4</strong> is folder mein rakhein</p>
+        </div>
+      </div>
+      <div class="birthday-text">
+        <p class="pre-title">✨ Today is Your Day ✨</p>
+        <h1 class="happy-birthday">Happy Birthday!</h1>
+        <p class="wish-short">May your day shine with joy, laughter and endless blessings — you truly deserve the world! 🌟</p>
+      </div>
+      <label for="step3" class="btn-open btn-open-gold">
+        <span class="btn-icon">💌</span> Open Wishes
+      </label>
+    </div>
+  </section>
+
+  <!-- ========== STEP 3: Zigzag Path Cards ========== -->
+  <section class="screen screen-3">
+    <header class="wishes-header">
+      <h2>Birthday Wishes For You</h2>
+      <p>Ek khaas raasta — har card ek naya surprise 💖</p>
+    </header>
+
+    <div class="cards-path">
+      <div class="path-line" aria-hidden="true"></div>
+
+      <article class="wish-card card-3d path-card path-left card-1">
+        <div class="card-pin">1</div>
+        <div class="card-icon">🌸</div>
+        <h3>Beautiful Soul</h3>
+        <p>Tumhari muskurahat har din ko roshan karti hai — tum jaisa koi nahi!</p>
+      </article>
+
+      <article class="wish-card card-3d path-card path-right card-2">
+        <div class="card-pin">2</div>
+        <div class="card-icon">⭐</div>
+        <h3>Shining Star</h3>
+        <p>Har saal tum aur chamakti ho — safalta aur khushi hamesha tumhare saath!</p>
+      </article>
+
+      <article class="wish-card card-3d path-card path-left card-3">
+        <div class="card-pin">3</div>
+        <div class="card-icon">🦋</div>
+        <h3>New Beginnings</h3>
+        <p>Naya saal nayi umeed, naye sapne aur zindagi bhar ki khushiyan lekar aaye!</p>
+      </article>
+
+      <article class="wish-card card-3d path-card path-right card-4">
+        <div class="card-pin">4</div>
+        <div class="card-icon">💫</div>
+        <h3>Forever Young</h3>
+        <p>Dil hamesha jawan rakho — haso, jiyo aur har pal ko yaadgar banao!</p>
+      </article>
+
+      <!-- Secret Scratch Card -->
+      <article class="wish-card card-3d path-card path-center scratch-card-wide">
+        <div class="card-pin gold">★</div>
+        <h3>🎁 Secret Surprise Card</h3>
+        <p class="scratch-hint">Poora scratch karo ya "Reveal All" dabao — khaas message chhupa hai!</p>
+
+        <div class="scratch-wrapper">
+          <div class="scratch-message">
+            <span class="heart-burst">💝</span>
+            <h4>You Are Loved!</h4>
+            <p>Tum duniya ki sabse khoobsurat cheez ho. Main hamesha tumhare saath hoon — aaj, kal aur hamesha. Happy Birthday! 🎉❤️</p>
+          </div>
+
+          <input type="checkbox" id="reveal-all" class="reveal-all-check">
+          <div class="scratch-overlay scratch-big">
+            <input type="checkbox" id="s01" class="scratch-check"><label for="s01"></label>
+            <input type="checkbox" id="s02" class="scratch-check"><label for="s02"></label>
+            <input type="checkbox" id="s03" class="scratch-check"><label for="s03"></label>
+            <input type="checkbox" id="s04" class="scratch-check"><label for="s04"></label>
+            <input type="checkbox" id="s05" class="scratch-check"><label for="s05"></label>
+            <input type="checkbox" id="s06" class="scratch-check"><label for="s06"></label>
+            <input type="checkbox" id="s07" class="scratch-check"><label for="s07"></label>
+            <input type="checkbox" id="s08" class="scratch-check"><label for="s08"></label>
+            <input type="checkbox" id="s09" class="scratch-check"><label for="s09"></label>
+            <input type="checkbox" id="s10" class="scratch-check"><label for="s10"></label>
+            <input type="checkbox" id="s11" class="scratch-check"><label for="s11"></label>
+            <input type="checkbox" id="s12" class="scratch-check"><label for="s12"></label>
+            <input type="checkbox" id="s13" class="scratch-check"><label for="s13"></label>
+            <input type="checkbox" id="s14" class="scratch-check"><label for="s14"></label>
+            <input type="checkbox" id="s15" class="scratch-check"><label for="s15"></label>
+            <input type="checkbox" id="s16" class="scratch-check"><label for="s16"></label>
+            <input type="checkbox" id="s17" class="scratch-check"><label for="s17"></label>
+            <input type="checkbox" id="s18" class="scratch-check"><label for="s18"></label>
+            <input type="checkbox" id="s19" class="scratch-check"><label for="s19"></label>
+            <input type="checkbox" id="s20" class="scratch-check"><label for="s20"></label>
+            <input type="checkbox" id="s21" class="scratch-check"><label for="s21"></label>
+            <input type="checkbox" id="s22" class="scratch-check"><label for="s22"></label>
+            <input type="checkbox" id="s23" class="scratch-check"><label for="s23"></label>
+            <input type="checkbox" id="s24" class="scratch-check"><label for="s24"></label>
+            <input type="checkbox" id="s25" class="scratch-check"><label for="s25"></label>
+            <input type="checkbox" id="s26" class="scratch-check"><label for="s26"></label>
+            <input type="checkbox" id="s27" class="scratch-check"><label for="s27"></label>
+            <input type="checkbox" id="s28" class="scratch-check"><label for="s28"></label>
+            <input type="checkbox" id="s29" class="scratch-check"><label for="s29"></label>
+            <input type="checkbox" id="s30" class="scratch-check"><label for="s30"></label>
+            <input type="checkbox" id="s31" class="scratch-check"><label for="s31"></label>
+            <input type="checkbox" id="s32" class="scratch-check"><label for="s32"></label>
+            <input type="checkbox" id="s33" class="scratch-check"><label for="s33"></label>
+            <input type="checkbox" id="s34" class="scratch-check"><label for="s34"></label>
+            <input type="checkbox" id="s35" class="scratch-check"><label for="s35"></label>
+            <input type="checkbox" id="s36" class="scratch-check"><label for="s36"></label>
+            <input type="checkbox" id="s37" class="scratch-check"><label for="s37"></label>
+            <input type="checkbox" id="s38" class="scratch-check"><label for="s38"></label>
+            <input type="checkbox" id="s39" class="scratch-check"><label for="s39"></label>
+            <input type="checkbox" id="s40" class="scratch-check"><label for="s40"></label>
+            <span class="scratch-text">✨ Scratch Here ✨</span>
+          </div>
+          <label for="reveal-all" class="reveal-all-btn">Reveal All 💖</label>
+        </div>
+      </article>
+    </div>
+
+    <div class="memories-section">
+      <div class="scroll-indicator">
+        <span>Scroll Down</span>
+        <div class="arrow-down"></div>
+      </div>
+      <a href="memories.html" class="btn-memories">
+        <span>📸</span> View Our Memories
+      </a>
+    </div>
+  </section>
+
+</body>
+</html>
